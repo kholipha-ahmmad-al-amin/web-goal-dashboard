@@ -1,0 +1,7 @@
+{
+  "name": "web-goal-dashboard",
+  "title": "Web Goal Dashboard",
+  "kind": "web",
+  "index": 213,
+  "description": "A functional browser based web goal dashboard project with interactive inputs and visible calculated results."
+}
